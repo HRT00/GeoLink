@@ -89,8 +89,6 @@ class InfoNCE(nn.Module):
         
         logits_per_image2 = logits_per_image1.T
         
-        logits_per_image1 = logit_scale * image_features1 @ image_features1.T
-        
         logits_per_image1_self = logit_scale * image_features1 @ image_features1.T
         logits_per_image2_self = logit_scale * image_features2 @ image_features2.T
         
