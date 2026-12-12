@@ -1119,3 +1119,7 @@ dialog img {
     transition:none
   }
 }
+
+/* Official conference artwork, displayed in its original proportions. */
+.conference-lockup .conference-logo{width:330px;height:auto;max-width:100%}
+@media(max-width:600px){.conference-lockup .conference-logo{width:270px}.conference-lockup{max-width:100%}}

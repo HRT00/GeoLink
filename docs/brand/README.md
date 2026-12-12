@@ -6,4 +6,4 @@ Original SVG identity, December 2026. Linked geometric frames with a shared ambe
 
 Letters are outlined from Manrope (weight 750); see `OFL-Manrope.txt` and the [Google Fonts source](https://github.com/google/fonts/tree/main/ofl/manrope). No external font service is used.
 
-The ACM Multimedia 2026 · Poster signature is a custom typographic venue label, not a redrawn official conference emblem. Project-page hierarchy references: [VGGT](https://vgg-t.github.io/), [Nerfies](https://nerfies.github.io/), [CUT3R](https://cut3r.github.io/). No logo artwork or code was copied from those projects.
+The conference signature uses the unmodified official ACM Multimedia 2026 logo with a separate Poster label. The conference artwork belongs to its respective owner. Project-page hierarchy references: [VGGT](https://vgg-t.github.io/), [Nerfies](https://nerfies.github.io/), [CUT3R](https://cut3r.github.io/). No logo artwork or code was copied from those projects.

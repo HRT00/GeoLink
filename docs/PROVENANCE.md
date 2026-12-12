@@ -46,3 +46,7 @@ The film is an explainer, **not a recording of live inference**. No fabricated r
 ## Credits
 
 The academic project-page structure and chaptered overview presentation are inspired by [GraceBench](https://iaie-physicalai.github.io/GraceBench/). The website HTML, CSS, JavaScript, and film implementation were written for GeoLink; GraceBench code, video, and figures were not copied. Underlying research and dataset assets retain their original rights and attribution.
+
+## Conference logo
+
+`assets/acm-mm-2026.png` is the unmodified original conference logo from https://2026.acmmm.org/assets/LOGO-ACM-2026-V2.png, referenced by the official conference header. It is displayed proportionally with its original colors. The mark belongs to its respective owner.
