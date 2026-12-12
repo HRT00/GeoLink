@@ -8,6 +8,17 @@
   --gold:#c88d36;
   --font:Inter,"Segoe UI",Arial,sans-serif
 }
+.conference-signature{display:flex;flex-direction:column;align-items:center;gap:9px;margin:0 auto 30px}
+.conference-lockup{display:inline-flex;align-items:center;justify-content:center;gap:13px;line-height:1;color:#172b43}
+.conference-name{font-size:18px;font-weight:750;letter-spacing:.045em}
+.conference-year{border-left:1px solid #c8d7dc;padding-left:13px;font-size:20px;font-weight:500;color:#167d8d;letter-spacing:.04em}
+.conference-detail{font-size:10px;letter-spacing:.04em;color:#637386}
+.presentation-type{display:inline-block;margin-left:8px;padding:1px 6px;border:1px solid #d8c695;border-radius:3px;color:#886819;font-size:9px;letter-spacing:.05em;line-height:1.5}
+.publication-header h1{font-size:25px;line-height:1.4;letter-spacing:-.025em;font-weight:550}
+.publication-header .project-wordmark{display:block;width:400px;max-width:100%;margin:0 auto 25px}
+.project-wordmark img{width:100%;height:auto}
+.publication-header .paper-title{color:#172b43}
+@media(max-width:600px){.conference-signature{margin-bottom:27px}.conference-name{font-size:15px}.conference-year{font-size:17px}.conference-detail{font-size:9px;letter-spacing:0}.presentation-type{margin-left:4px}.publication-header .project-wordmark{width:280px;margin-bottom:23px}.publication-header h1{font-size:19px}.conference-detail .presentation-type{display:table;margin:5px auto 0}}
 * {
   box-sizing:border-box
 }
