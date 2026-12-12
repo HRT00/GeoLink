@@ -9,7 +9,8 @@
 </h5>
 
 <p align="center">
-  <a href="https://github.com/HRT00/GeoLink"><img src="https://img.shields.io/badge/Project-GitHub-181717?logo=github&logoColor=white" alt="Project"></a>
+  <a href="https://hrt00.github.io/GeoLink/"><img src="https://img.shields.io/badge/Project-Interactive_Demos-215c91" alt="Project page and interactive demos"></a>
+  <a href="https://github.com/HRT00/GeoLink"><img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white" alt="Code"></a>
   <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="MIT License"></a>
   <a href="https://arxiv.org/abs/2604.13183"><img src="https://img.shields.io/badge/arXiv-2604.13183-b31b1b" alt="arXiv"></a>
 </p>
@@ -26,17 +27,30 @@
 
 <p align="center">
   <sup>1</sup>CUHK-Shenzhen; 
-  <sup>2</sup>Xiamen Univeristy; 
+  <sup>2</sup>Xiamen University;
   <sup>3</sup>UESTC;
-  <sup>4</sup>Foshan Univeristy;
-  <sup>5</sup>Tongji Univeristy;
+  <sup>4</sup>Foshan University;
+  <sup>5</sup>Tongji University;
 </p>
 
 <p align="center">
   <sup>*</sup>Equal contribution. <sup>†</sup>Corresponding author.
 </p>
 
+## 🎬 Project Page & Demos
+
+**[Open the GeoLink project page →](https://hrt00.github.io/GeoLink/)**
+
+- **[50-second overview film](https://hrt00.github.io/GeoLink/assets/geolink-overview.mp4)** with English captions and chapter navigation.
+- **[3D scene explorer](https://hrt00.github.io/GeoLink/#demos)** with real released point clouds from all three datasets.
+- **[Weather comparison](https://hrt00.github.io/GeoLink/#weather)** with a draggable comparison of the original Figure 5 feature visualizations.
+- **[Results explorer](https://hrt00.github.io/GeoLink/#results)** covering Tables 2–4, sortable metrics, and CSV export.
+- Redesigned conceptual figures: **[Framework](docs/assets/framework-v2.png)** · **[Motivation](docs/assets/motivation-v2.png)**. PDF copies are available on the project page.
+
+These demos visualize released data and published results; they do not run live model inference. See [asset provenance](docs/PROVENANCE.md) and [preview/rebuild instructions](tools/demo/README.md).
+
 ## <a id="news"></a> 🔥 News
+- 🎬[December 13, 2026]: The [interactive project page](https://hrt00.github.io/GeoLink/), overview film, and redesigned conceptual figures are available.
 - 🎉[October 1, 2026]: The source code and [GeoLink-3D dataset](https://huggingface.co/datasets/ZhangHY/GeoLink-3D) have been released.
 - 😃 [September 20, 2026]: GeoLink was featured on [WeChat](https://mp.weixin.qq.com/s/OxTDz4_yiE_sIRmfN3dRTg) (公众号：**Visual-Language Navigation / 视觉语言导航**).
 - 🎉[July 10, 2026]: GeoLink is accepted by ACMMM'26. See you in Rio de Janeiro, Brazil!
@@ -178,7 +192,7 @@ Query and gallery images should be organized in subfolders named by location ID.
 If you find our paper and code useful in your research, please consider citing our work 📝:
 ```bibtex
 @article{zhang2026geolink,
-  title={GeoLink: A 3D-Aware Framework Towards Better Generalization in Cross-View Geo-Localization},
+  title={GeoLink: A 3D-aware Framework to Improve Generalization for Cross-view Geo-localization},
   author={Zhang, Hongyang and Liu, Yinhao and Zhang, Haitao and Wen, Zhongyi and Kuang, Zhenyu and Liang, Shuxian and Hua, Xiansheng},
   journal={arXiv preprint arXiv:2604.13183},
   year={2026}

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.000
+The same location looks different from a drone and a satellite. Viewpoint, occlusion, and weather complicate matching.
+
+2
+00:00:10.000 --> 00:00:20.000
+GeoLink reconstructs scene point clouds with VGGT. Structural features guide representation learning during training.
+
+3
+00:00:20.000 --> 00:00:30.000
+At inference, query and gallery images use a shared image encoder and aggregation module. Descriptors support retrieval without point clouds.
+
+4
+00:00:30.000 --> 00:00:40.000
+Published PCA visualizations compare CV-Cities and GeoLink under fog-rain, fog-snow, and rain-snow. These are original Figure 5 panels.
+
+5
+00:00:40.000 --> 00:00:50.000
+Across six cross-area transfers in Drone-to-Satellite retrieval, GeoLink has the highest Recall@1 in Table 2. Full results are available below.

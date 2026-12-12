@@ -1,0 +1,78 @@
+{
+  "paper": "https://arxiv.org/html/2604.13183v4",
+  "source_sha256": "27746cc65d7631abc2ff7afa1d0e4713f2844ca39215f746ded1c0c052742943",
+  "pointcloud_revision": "076d58790e260f6d025433c4e6eaf52549c132dc",
+  "clouds": [
+    {
+      "id": "university",
+      "label": "University-1652 \u00b7 0839",
+      "path": "Univerisity-1652-3D/0839_group0/points3D.txt",
+      "url": "https://huggingface.co/datasets/ZhangHY/GeoLink-3D/resolve/076d58790e260f6d025433c4e6eaf52549c132dc/Univerisity-1652-3D/0839_group0/points3D.txt",
+      "file": "assets/cloud-university.json",
+      "totalPoints": 17525,
+      "displayPoints": 12000,
+      "sha256": "7f3d997260c3fba88253fb6e1e2aa201e0aaf8db0e29d75adbdd7aab74697beb"
+    },
+    {
+      "id": "sues",
+      "label": "SUES-200 \u00b7 0001 \u00b7 150 m",
+      "path": "SUES-200-3D/150/drone150_colmap_output/0001_group0/points3D.txt",
+      "url": "https://huggingface.co/datasets/ZhangHY/GeoLink-3D/resolve/076d58790e260f6d025433c4e6eaf52549c132dc/SUES-200-3D/150/drone150_colmap_output/0001_group0/points3D.txt",
+      "file": "assets/cloud-sues.json",
+      "totalPoints": 13427,
+      "displayPoints": 12000,
+      "sha256": "f9956beb249d94de95911ec481cf4b8d3d45962b176292302c46cc2567afd133"
+    },
+    {
+      "id": "denseuav",
+      "label": "DenseUAV \u00b7 000000",
+      "path": "DenseUAV-3D/000000_group0/points3D.txt",
+      "url": "https://huggingface.co/datasets/ZhangHY/GeoLink-3D/resolve/076d58790e260f6d025433c4e6eaf52549c132dc/DenseUAV-3D/000000_group0/points3D.txt",
+      "file": "assets/cloud-denseuav.json",
+      "totalPoints": 7373,
+      "displayPoints": 7299,
+      "sha256": "0171c22e51ce053284b5348bbc2b6d2cdf4c179b2ecb3f967923083a29e57d7f"
+    }
+  ],
+  "pca_crop_columns": [
+    [
+      133,
+      405
+    ],
+    [
+      430,
+      701
+    ],
+    [
+      744,
+      1013
+    ],
+    [
+      1041,
+      1313
+    ],
+    [
+      1357,
+      1628
+    ],
+    [
+      1656,
+      1928
+    ]
+  ],
+  "pca_crop_rows": [
+    [
+      77,
+      350
+    ],
+    [
+      373,
+      646
+    ],
+    [
+      667,
+      940
+    ]
+  ],
+  "cloud_processing": "Remove farthest 1% from median center; deterministic random sample (seed 2026), center and uniform scale for display. RGB preserved. These samples are not model inputs or retrieval predictions."
+}

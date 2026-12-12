@@ -1,0 +1,5 @@
+beautifulsoup4>=4.12
+requests>=2.31
+Pillow>=10
+numpy>=1.24
+imageio-ffmpeg>=0.5

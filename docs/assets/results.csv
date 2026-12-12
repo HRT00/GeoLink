@@ -1,0 +1,107 @@
+protocol,transfer_or_weather,method,recall_at_1_percent,average_precision_percent,source
+Drone → Satellite,University-1652 → SUES-200,MCCG,70.31,74.58,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,MCCG,80.09,83.18,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,MCCG,34.7,39.47,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,MCCG,50.52,55.35,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,MCCG,17.54,13.01,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,MCCG,16.66,14.68,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,Sample4Geo,82.03,85.12,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,Sample4Geo,78.94,81.86,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,Sample4Geo,62.13,66.48,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,Sample4Geo,37.9,42.54,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,Sample4Geo,33.46,22.28,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,Sample4Geo,24.56,17.63,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,DAC,87.65,89.8,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,DAC,86.44,88.7,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,DAC,61.52,65.62,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,DAC,45.41,50.03,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,DAC,37.81,26.99,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,DAC,25.37,18.02,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,MFRGN,78.28,81.75,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,MFRGN,67.22,71.14,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,MFRGN,35.58,40.95,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,MFRGN,37.95,41.73,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,MFRGN,23.6,16.08,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,MFRGN,22.55,14.51,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,CV-Cities,90.27,91.77,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,CV-Cities,89.67,91.34,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,CV-Cities,57.69,62.22,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,CV-Cities,36.76,32.43,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,CV-Cities,38.87,28.44,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,CV-Cities,21.6,16.74,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,QDFL,92.01,92.82,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,QDFL,87.33,89.1,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,QDFL,63.08,66.36,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,QDFL,65.83,71.5,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,QDFL,31.4,20.34,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,QDFL,27.6,19.38,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,Game4Loc,86.75,89.07,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,Game4Loc,67.19,71.4,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,Game4Loc,44.86,49.35,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,Game4Loc,26.47,31.05,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,Game4Loc,22.88,18.54,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,Game4Loc,20.44,17.32,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,MMGeo,85.01,87.6,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,MMGeo,79.05,82.05,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,MMGeo,48.76,53.77,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,MMGeo,33.92,38.28,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,MMGeo,17.76,13.62,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,MMGeo,18.08,13.17,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → SUES-200,GeoLink,93.44,94.38,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → SUES-200,GeoLink,93.25,94.31,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → University-1652,GeoLink,63.41,67.69,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,DenseUAV → University-1652,GeoLink,68.28,72.26,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,University-1652 → DenseUAV,GeoLink,39.3,27.93,https://arxiv.org/html/2604.13183v4#S4.T2
+Drone → Satellite,SUES-200 → DenseUAV,GeoLink,33.03,23.12,https://arxiv.org/html/2604.13183v4#S4.T2
+Satellite → Drone,University-1652 → SUES-200,MCCG,78.13,68.94,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,MCCG,93.13,81.04,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,MCCG,66.87,39.41,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,MCCG,81.83,47.86,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,Sample4Geo,90.63,84.25,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,Sample4Geo,91.56,71.43,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,Sample4Geo,82.56,61.51,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,Sample4Geo,81.74,45.21,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,DAC,93.75,88.92,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,DAC,98.13,89.5,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,DAC,82.7,60.2,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,DAC,86.02,44.9,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,MFRGN,84.06,63.17,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,MFRGN,96.25,60.23,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,MFRGN,74.7,39.23,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,MFRGN,86.59,25.03,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,CV-Cities,96.56,88.07,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,CV-Cities,98.41,88.13,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,CV-Cities,78.31,56.85,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,CV-Cities,83.58,71.66,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,QDFL,82.31,88.98,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,QDFL,96.56,86.62,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,QDFL,83.63,62.2,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,QDFL,62.01,71.97,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,Game4Loc,93.44,89.22,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,Game4Loc,88.44,67.4,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,Game4Loc,77.64,45.81,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,Game4Loc,71.75,26.19,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,MMGeo,91.25,84.61,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,MMGeo,93.13,75.76,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,MMGeo,76.53,47.44,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,MMGeo,72.33,35.43,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,University-1652 → SUES-200,GeoLink,98.13,93.65,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → SUES-200,GeoLink,98.13,90.41,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,SUES-200 → University-1652,GeoLink,85.98,65.13,https://arxiv.org/html/2604.13183v4#S4.T3
+Satellite → Drone,DenseUAV → University-1652,GeoLink,95.0,78.84,https://arxiv.org/html/2604.13183v4#S4.T3
+Adverse weather,Fog + rain,Sample4Geo,37.4,44.13,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + snow,Sample4Geo,26.68,33.05,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Rain + snow,Sample4Geo,45.81,51.58,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Wind,Sample4Geo,59.35,64.58,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + rain,DAC,73.23,76.72,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + snow,DAC,45.03,50.57,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Rain + snow,DAC,68.97,73.07,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Wind,DAC,86.23,88.39,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + rain,CV-Cities,75.11,79.06,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + snow,CV-Cities,72.33,76.58,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Rain + snow,CV-Cities,85.24,87.79,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Wind,CV-Cities,88.11,90.23,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + rain,GeoLink,81.78,84.59,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Fog + snow,GeoLink,78.34,81.53,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Rain + snow,GeoLink,89.03,90.7,https://arxiv.org/html/2604.13183v4#S4.T4
+Adverse weather,Wind,GeoLink,88.5,90.43,https://arxiv.org/html/2604.13183v4#S4.T4

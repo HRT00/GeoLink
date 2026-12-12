@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GeoLink: 3D-aware training for generalizable cross-view geo-localization. Explore real point clouds, published weather comparisons, and cross-area results.">
+  <meta property="og:title" content="GeoLink | 3D-aware training. 2D-only retrieval.">
+  <meta property="og:description" content="An interactive guide to GeoLink, ACM Multimedia 2026. Real 3D scenes, visual comparisons, and published results.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://hrt00.github.io/GeoLink/assets/film-poster.jpg">
+  <meta name="theme-color" content="#215c91">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+  <title>GeoLink | Generalizable Cross-view Geo-localization</title>
+</head>
+<body>
+  <a class="skip-link" href="#demos">Skip to demos</a>
+  <main>
+    <header class="publication-header">
+      <p class="eyebrow"><span class="brand-mark" aria-hidden="true">⌖</span> ACM MULTIMEDIA 2026 · POSTER</p>
+      <h1><span>GeoLink:</span> A 3D-aware Framework<br class="desktop-break"> to Improve Generalization for<br class="desktop-break"> Cross-view Geo-localization</h1>
+      <div class="authors">
+        <a href="https://hrt00.github.io/hyzhang.github.io/">Hongyang Zhang<sup>1,*</sup></a>
+        <span>Yinhao Liu<sup>2,*</sup></span><span>Haitao Zhang<sup>2</sup></span>
+        <span>Zhongyi Wen<sup>3</sup></span><span>Zhenyu Kuang<sup>4</sup></span>
+        <span>Shuxian Liang<sup>5,†</sup></span><span>Xian-Sheng Hua<sup>5,†</sup></span>
+      </div>
+      <p class="affiliations"><span><sup>1</sup>CUHK-Shenzhen</span><span><sup>2</sup>Xiamen University</span><span><sup>3</sup>UESTC</span><span><sup>4</sup>Foshan University</span><span><sup>5</sup>Tongji University</span></p>
+      <p class="author-note">* Equal contribution &nbsp; † Corresponding authors</p>
+      <nav class="resource-nav" aria-label="Research resources">
+        <a href="https://arxiv.org/abs/2604.13183" target="_blank" rel="noopener">Paper ↗</a>
+        <a href="https://github.com/HRT00/GeoLink" target="_blank" rel="noopener">Code ↗</a>
+        <a href="https://huggingface.co/datasets/ZhangHY/GeoLink-3D" target="_blank" rel="noopener">GeoLink-3D ↗</a>
+        <a href="https://github.com/HRT00/GeoLink/blob/main/poster.pdf" target="_blank" rel="noopener">Poster ↗</a>
+        <a href="#demos">Demos ↓</a><a href="#results">Results</a><a href="#citation">BibTeX</a>
+      </nav>
+    </header>
+
+    <section class="wide teaser" aria-label="GeoLink overview film">
+      <video id="overview-film" controls muted playsinline loop preload="metadata" poster="assets/film-poster.jpg" aria-label="50-second GeoLink overview: viewpoint ambiguity, 3D guidance, image-only inference, weather comparisons, and cross-area results">
+        <source src="assets/geolink-overview.mp4" type="video/mp4">
+        <track kind="captions" src="assets/overview.vtt" srclang="en" label="English">
+        <a href="assets/geolink-overview.mp4">Download the overview video</a>.
+      </video>
+      <div class="film-chapters" aria-label="Video chapters">
+        <button data-seek="0">00:00 <span>The view gap</span></button>
+        <button data-seek="10">00:10 <span>3D guidance</span></button>
+        <button data-seek="20">00:20 <span>2D inference</span></button>
+        <button data-seek="30">00:30 <span>Weather robustness</span></button>
+        <button data-seek="40">00:40 <span>Generalization</span></button>
+        <a href="assets/geolink-overview.mp4" download>Download ↓</a>
+      </div>
+      <p class="teaser-caption"><strong>Learn from geometry. Retrieve with images.</strong> GeoLink uses scene-level 3D structure to learn transferable features, then matches drone and satellite images in unseen regions with a 2D-only inference pipeline.</p>
+      <p class="scope-line"><strong>3</strong> benchmarks <span>·</span> <strong>6</strong> cross-area transfers in Drone → Satellite <span>·</span> <strong>4</strong> weather conditions</p>
+      <details class="source-notes"><summary>About this demo and its sources</summary><p>The film explains the method using conceptual illustrations, released point-cloud samples, original Figure 5 panels, and the numbers in Table 2 of <a href="https://arxiv.org/html/2604.13183v4">arXiv v4</a>. It is a research explainer, not a recording of online model inference. The comparisons below replay published evidence; the point-cloud viewer renders real released data. <a href="PROVENANCE.md">Asset provenance and transformations</a>.</p></details>
+    </section>
+
+    <section class="content" id="abstract">
+      <p class="section-kicker">THE IDEA</p><h2>Geometry helps representations travel.</h2>
+      <p>Matching the same location from a drone and a satellite is difficult when viewpoints, regions, and weather change. Appearance alone can overemphasize shadows, repetitive textures, or background content. GeoLink reconstructs scene point clouds from multi-view drone images and uses them as structural anchors during training.</p>
+      <p>Geometry-aware semantic refinement regulates excessive dependencies between 2D and 3D features. Unified view relation distillation transfers 3D structural relations to the image representations. At test time, only the query and gallery images are needed.</p>
+      <figure class="paper-figure"><a href="assets/motivation-v2.png" data-lightbox aria-label="Enlarge the redesigned motivation figure"><img src="assets/motivation-v2.png" alt="Conceptual motivation: ambiguous 2D appearance across viewpoints, and scene geometry as a stable anchor for learning 2D representations." loading="lazy" width="1672" height="941"></a><figcaption>Motivation, visually redesigned. Scene illustrations explain the idea; they are not additional experimental evidence. <a href="assets/motivation-v2.png" download>PNG ↓</a> · <a href="assets/motivation-v2.pdf" download>PDF ↓</a></figcaption></figure>
+    </section>
+
+    <section class="wide demo-section" id="demos">
+      <div class="section-heading"><div><p class="section-kicker">DEMO 01 · REAL RELEASED DATA</p><h2>Explore the geometry behind GeoLink.</h2></div><a class="text-link" href="https://huggingface.co/datasets/ZhangHY/GeoLink-3D">Full dataset ↗</a></div>
+      <p class="section-intro">Rotate a reconstructed scene from each benchmark. These point clouds supply structural guidance during training.</p>
+      <div class="cloud-layout">
+        <div class="cloud-stage">
+          <canvas id="point-cloud" tabindex="0" aria-label="Interactive reconstructed point cloud. Drag to rotate; use arrow keys to rotate and plus or minus to zoom.">Your browser does not support canvas. Download the source point cloud using the link beside this viewer.</canvas>
+          <div class="cloud-hud"><span id="cloud-name">University-1652</span><span class="live-label">RECONSTRUCTED SCENE</span></div>
+          <p id="cloud-status" role="status">Loading point cloud…</p>
+          <span class="cloud-hint">DRAG TO ORBIT · + / − TO ZOOM</span>
+        </div>
+        <div class="cloud-controls">
+          <label for="scene-select">Choose a scene</label>
+          <select id="scene-select"><option value="0">University-1652 · 0839</option><option value="1">SUES-200 · 0001 · 150 m</option><option value="2">DenseUAV · 000000</option></select>
+          <div class="button-row"><button id="rotate-toggle" aria-pressed="true">Pause rotation</button><button id="reset-camera">Reset view</button></div>
+          <label for="cloud-zoom">Zoom <output id="zoom-value">1.0×</output></label><input id="cloud-zoom" type="range" min="0.6" max="2.4" step="0.1" value="1">
+          <div class="training-flow" aria-label="Point-cloud training pipeline"><span>Multi-view drone images</span><span aria-hidden="true">↓</span><strong>Offline VGGT reconstruction</strong><span aria-hidden="true">↓</span><span>Point-NN + multi-expert features</span><span aria-hidden="true">↓</span><strong>Guide 2D representation learning</strong></div>
+          <p class="small-note" id="cloud-meta"></p>
+          <a id="cloud-source" class="text-link" href="https://huggingface.co/datasets/ZhangHY/GeoLink-3D">Download original points3D.txt ↗</a>
+        </div>
+      </div>
+      <p class="small-note">Display samples are centered, uniformly scaled, and subsampled after removing the farthest 1% of points. Original RGB colors are preserved. This viewer shows reconstructed geometry; it does not run the encoder.</p>
+    </section>
+
+    <section class="content" id="method">
+      <p class="section-kicker">THE FRAMEWORK</p><h2>3D-aware training. 2D-only inference.</h2>
+      <figure class="paper-figure"><a href="assets/framework-v2.png" data-lightbox aria-label="Enlarge the redesigned framework"><img src="assets/framework-v2.png" alt="GeoLink framework, separating training with 3D structural guidance from image-only inference." loading="lazy" width="1672" height="941"></a><figcaption>A redesigned overview of the learning and retrieval stages. The diagram is a conceptual summary; see the original figure for full notation. <a href="assets/framework-v2.png" download>PNG ↓</a> · <a href="assets/framework-v2.pdf" download>PDF ↓</a></figcaption></figure>
+      <div class="method-points"><div><span>01</span><h3>Reconstruct & encode</h3><p>VGGT supplies offline point clouds. A non-parametric Point-NN encoder and the mixture of multi-expert block encode structural cues.</p></div><div><span>02</span><h3>Refine & distill</h3><p>Cross-view and intra-view objectives preserve discriminative features, while geometric refinement and relation distillation improve transfer.</p></div><div><span>03</span><h3>Retrieve with images</h3><p>Query and gallery descriptors come from the image encoder and aggregation module. Rank gallery locations by descriptor similarity.</p></div></div>
+      <details class="original-figure"><summary>View the original paper framework and motivation</summary><figure><a href="assets/overview.webp" data-lightbox><img src="assets/overview.webp" alt="Original GeoLink framework, Figure 3 in arXiv v4." loading="lazy" width="2373" height="1448"></a><figcaption>Original Figure 3.</figcaption></figure><figure><a href="assets/motivation_new.webp" data-lightbox><img src="assets/motivation_new.webp" alt="Original motivation figure from the paper." loading="lazy" width="1834" height="1203"></a><figcaption>Original Figure 2.</figcaption></figure></details>
+    </section>
+
+    <section class="wide demo-section" id="weather">
+      <p class="section-kicker">DEMO 02 · PUBLISHED FEATURE VISUALIZATIONS</p><h2>Look through the weather.</h2>
+      <p class="section-intro">Select a weather condition and move the slider to compare CV-Cities with GeoLink. Both views and all feature maps are cropped directly from the paper’s Figure 5.</p>
+      <div class="segmented" id="weather-tabs" aria-label="Weather condition"><button data-case="0" aria-pressed="true">Fog + rain</button><button data-case="1" aria-pressed="false">Fog + snow</button><button data-case="2" aria-pressed="false">Rain + snow</button></div>
+      <p id="case-description" class="case-description" aria-live="polite"></p>
+      <div class="weather-grid">
+        <div class="weather-labels"><span>INPUT IMAGES</span><span>PCA FEATURES · DRAG TO COMPARE</span></div>
+        <div class="weather-row"><figure class="input-panel"><img id="drone-input" src="assets/fog-rain-drone.webp" alt="Drone image under fog and rain"><figcaption>Drone view</figcaption></figure><div class="comparison" id="drone-comparison"><img class="baseline" id="drone-baseline" src="assets/fog-rain-baseline-drone.webp" alt="CV-Cities drone PCA features"><div class="reveal"><img id="drone-ours" src="assets/fog-rain-geolink-drone.webp" alt="GeoLink drone PCA features"></div><span class="compare-badge ours">GeoLink</span><span class="compare-badge prior">CV-Cities</span><span class="compare-line" aria-hidden="true"></span></div>
+        <figure class="input-panel"><img id="satellite-input" src="assets/fog-rain-satellite.webp" alt="Corresponding satellite image"><figcaption>Satellite view</figcaption></figure><div class="comparison" id="satellite-comparison"><img class="baseline" id="satellite-baseline" src="assets/fog-rain-baseline-satellite.webp" alt="CV-Cities satellite PCA features"><div class="reveal"><img id="satellite-ours" src="assets/fog-rain-geolink-satellite.webp" alt="GeoLink satellite PCA features"></div><span class="compare-badge ours">GeoLink</span><span class="compare-badge prior">CV-Cities</span><span class="compare-line" aria-hidden="true"></span></div></div>
+      </div>
+      <div class="compare-control"><span>CV-Cities only</span><label class="sr-only" for="compare-range">Amount of GeoLink features shown</label><input id="compare-range" type="range" min="0" max="100" value="50"><span>GeoLink only</span></div>
+      <p class="small-note">University-1652 → SUES-200 @ 150 m, Drone → Satellite. PCA colors visualize feature structure, not confidence or probability. Colored rectangles are original paper annotations. <a href="assets/pca.webp" data-lightbox>View the full source figure ↗</a></p>
+    </section>
+
+    <section class="wide results-section" id="results">
+      <p class="section-kicker">DEMO 03 · RESULTS EXPLORER</p><h2>Test the transfer, not just the training region.</h2>
+      <p class="section-intro">Explore the reported cross-area and adverse-weather experiments. Choose a protocol and transfer setting; sort by Recall@1 or average precision.</p>
+      <div class="results-controls"><div><label for="protocol-select">Retrieval protocol</label><select id="protocol-select"><option value="d2s">Drone → Satellite</option><option value="s2d">Satellite → Drone</option><option value="weather">Adverse weather · Drone → Satellite</option></select></div><div><label for="domain-select">Train → evaluate</label><select id="domain-select"></select></div><a class="text-link" href="assets/results.csv" download>Download CSV ↓</a></div>
+      <div class="result-summary" aria-live="polite"><strong id="headline-number"></strong><div><span id="headline-label"></span><small id="headline-delta"></small></div></div>
+      <div class="results-layout"><div><div class="metric-switch" aria-label="Chart metric"><button data-metric="0" aria-pressed="true">Recall@1</button><button data-metric="1" aria-pressed="false">Average precision</button></div><div id="result-chart" class="result-chart" role="img" aria-label="Method comparison"></div><div class="chart-axis"><span>0%</span><span>50%</span><span>100%</span></div></div><div class="table-scroll" tabindex="0" role="region" aria-label="Published results"><table><caption id="table-caption"></caption><thead><tr><th scope="col">Method</th><th scope="col" aria-sort="descending"><button data-sort="0">R@1 ↑</button></th><th scope="col" aria-sort="none"><button data-sort="1">AP ↑</button></th></tr></thead><tbody id="results-body"></tbody></table></div></div>
+      <p class="small-note" id="result-note"></p><p class="small-note">All scores are percentages from <a id="table-source" href="https://arxiv.org/html/2604.13183v4#S4.T2">the published paper</a>; no measurements are estimated by this website. Best values (including ties) are bold. “pp” means percentage points.</p>
+    </section>
+
+    <section class="content" id="resources"><p class="section-kicker">REPRODUCE & BUILD</p><h2>From the demo to your experiments.</h2><div class="resource-grid"><a href="https://github.com/HRT00/GeoLink#-how-to-use"><strong>Training & evaluation ↗</strong><span>Environment, dataset layout, three training entry points, and image-only evaluation.</span></a><a href="https://huggingface.co/datasets/ZhangHY/GeoLink-3D"><strong>GeoLink-3D dataset ↗</strong><span>Reconstructed scene point clouds for University-1652, SUES-200, and DenseUAV.</span></a><a href="https://arxiv.org/html/2604.13183v4"><strong>Read the full paper ↗</strong><span>Objectives, protocols, ablations, computational cost, and limitations.</span></a></div></section>
+    <section class="content citation" id="citation"><div class="citation-heading"><h2>BibTeX</h2><button id="copy-citation">Copy citation</button></div><pre><code id="bibtex">@inproceedings{zhang2026geolink,
+  title = {GeoLink: A 3D-aware Framework to Improve Generalization
+           for Cross-view Geo-localization},
+  author = {Zhang, Hongyang and Liu, Yinhao and Zhang, Haitao and
+            Wen, Zhongyi and Kuang, Zhenyu and Liang, Shuxian and
+            Hua, Xian-Sheng},
+  booktitle = {Proceedings of the 34th ACM International Conference
+               on Multimedia},
+  year = {2026},
+  doi = {10.1145/3767308.3835330},
+  url = {https://arxiv.org/abs/2604.13183}
+}</code></pre><p id="copy-status" class="small-note" role="status"></p></section>
+  </main>
+  <footer class="content"><span>GeoLink · ACM Multimedia 2026</span><span>Presentation inspired by <a href="https://iaie-physicalai.github.io/GraceBench/">GraceBench</a>. <a href="PROVENANCE.md">Sources & credits</a>.</span></footer>
+  <dialog id="figure-dialog" aria-label="Expanded research figure"><button id="close-figure" aria-label="Close figure">Close ×</button><img id="dialog-image" alt=""></dialog>
+  <noscript><p class="content">Enable JavaScript for the interactive demos. The video, paper figures, resource links, and <a href="assets/results.csv">published results CSV</a> remain available.</p></noscript>
+</body>
+</html>
