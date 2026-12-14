@@ -45,9 +45,7 @@
 - **[3D scene explorer](https://hrt00.github.io/GeoLink/#demos)** with real released point clouds from all three datasets.
 - **[Weather comparison](https://hrt00.github.io/GeoLink/#weather)** with a draggable comparison of the original Figure 5 feature visualizations.
 - **[Results explorer](https://hrt00.github.io/GeoLink/#results)** covering Tables 2–4, sortable metrics, and CSV export.
-- Redesigned conceptual figures: **[Framework](docs/assets/framework-v2.png)** · **[Motivation](docs/assets/motivation-v2.png)**. PDF copies are available on the project page.
-
-These demos visualize released data and published results; they do not run live model inference. See [asset provenance](docs/PROVENANCE.md) and [preview/rebuild instructions](tools/demo/README.md).
+- Redesigned conceptual figures: **[Framework](docs/assets/framework-v2.png)** · **[Motivation](docs/assets/motivation-v2.png)**.
 
 ## <a id="news"></a> 🔥 News
 - 🎬[December 13, 2026]: The [interactive project page](https://hrt00.github.io/GeoLink/), overview film, and redesigned conceptual figures are available.
